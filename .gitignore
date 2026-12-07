@@ -1,0 +1,9 @@
+node_modules/
+server/node_modules/
+dist/
+server/dist/
+dev-dist/
+.env
+.mysql-data/
+*.log
+.DS_Store
